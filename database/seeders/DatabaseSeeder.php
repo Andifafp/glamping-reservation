@@ -19,6 +19,7 @@ class DatabaseSeeder extends Seeder
             CategorySeeder::class,
             RoomTypeSeeder::class,
             ArticleSeeder::class,
+            PhotoSeeder::class,
             BookingSeeder::class,
         ]);
     }

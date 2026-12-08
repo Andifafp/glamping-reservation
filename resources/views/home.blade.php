@@ -12,7 +12,7 @@
 @section('content')
     {{-- Hero --}}
     <section class="relative isolate overflow-hidden bg-palung text-white">
-        @include('partials.hero-scene')
+        @include('partials.hero-slideshow')
         <div class="absolute inset-0 bg-gradient-to-r from-palung/85 via-palung/40 to-transparent" aria-hidden="true"></div>
 
         <div class="relative mx-auto max-w-6xl px-4 pt-20 pb-40 sm:px-6 sm:pt-28 sm:pb-48">
