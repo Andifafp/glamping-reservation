@@ -20,6 +20,9 @@
             Terbit <time datetime="{{ $article->published_at->toDateString() }}">{{ $article->published_at->translatedFormat('d F Y') }}</time>@if ($article->author) oleh {{ $article->author->name }}@endif
         </p>
 
+        @if ($article->thumbnail)
+            <img src="{{ asset('storage/' . $article->thumbnail) }}" alt="Gambar artikel {{ $article->title }}" class="mt-8 aspect-[16/9] w-full rounded-2xl object-cover">
+        @endif
         @if ($article->excerpt)
             <p class="mt-8 border-l-2 border-ombak pl-5 text-lg leading-8 text-palung/80">{{ $article->excerpt }}</p>
         @endif
